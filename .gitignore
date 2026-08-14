@@ -1,0 +1,14 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+renv/library/
+renv/staging/
+rsconnect/
+*.xlsx
+*.xls
+*.csv
+!inst/extdata/*.csv
+!tests/fixtures/*.csv
+.env
+work/
